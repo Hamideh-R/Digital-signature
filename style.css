@@ -1,0 +1,37 @@
+html {
+  direction: rtl;
+}
+
+body {
+  text-align: center;
+  font-family: vazir, sans-serif;
+  background-color: #f0f0f0;
+  padding: 2rem;
+}
+
+canvas {
+  border: 2px dashed #333;
+  background-color: white;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.controls {
+  margin-top: 1rem;
+}
+
+button {
+  font-family: vazir, sans-serif;
+  font-size: 1rem;
+  padding: 0.6rem 1.2rem;
+  margin: 0 0.5rem;
+  border: none;
+  background-color: #1e88e5;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
